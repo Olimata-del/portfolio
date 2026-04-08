@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Olimata Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css"> </head>
+<body class="contact-page">
+
+    <header>
+        <nav>
+            <div class="logo"><span class="big-o">O</span>limata Faye</div>
+            <ul class="nav-links">
+                <li><a href="Apropos.html">A Propos</a></li>
+                <li><a href="projet.html">Projets</a></li>
+                 <li><a href="compétences.html">Compétences</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container contact-container">
+        <h1 class="main-title">Contactez-<span class="accent-text">Moi</span></h1>
+
+        <div class="contact-grid">
+            
+            <section class="contact-card">
+                <h3><i class="fas fa-envelope"></i> Message Direct</h3>
+                <form action="#">
+                    <div class="input-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="votre@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="msg">Message</label>
+                        <textarea id="msg" rows="4" placeholder="Bonjour Olimata..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-cv">Envoyer</button>
+                </form>
+            </section>
+
+            <section class="contact-card">
+                <h3><i class="fas fa-rocket"></i> Lancer un Projet</h3>
+                <form action="#">
+                    <div class="input-group">
+                        <label for="p-type">Type de projet</label>
+                        <select id="p-type">
+                            <option value="web">Site Web</option>
+                            <option value="mobile">Application Mobile</option>
+                            <option value="design">Design UI/UX</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="budget">Description du besoin</label>
+                        <textarea id="budget" rows="4" placeholder="Décrivez votre projet ici..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-cv">Soumettre l'idée</button>
+                </form>
+            </section>
+
+            
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>&copy; 2026 - Olimata</p>
+    </footer>
+</body>
+</html>
